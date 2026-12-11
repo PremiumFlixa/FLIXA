@@ -1,6 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.4/Flixa1.0.4.apk",
-  "releaseNotes": ""
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.5/Flixa1.0.5.apk",
+  "releaseNotes": ""releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.5\n\n➕ เพิ่มแหล่งข้อมูลเว็บใหม่\n🎯 กรอบโฟกัสชัดเจน ใช้งานรีโมตง่ายขึ้น\n⚡ แก้ไขปุ่มปรับความเร็วให้ทำงานได้สมบูรณ์"
+"
 }
