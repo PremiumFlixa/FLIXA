@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.3/Flixa1.0.3.apk",
-  "releaseNotes": "✨ มีอะไรใหม่ใน FLIXA v1.0.3\n\n- เพิ่มปุ่มแสดงภาษาสำหรับรายการภาษาเดียว (SingleAudioLangButton)\n- รองรับการเลื่อนโฟกัสรีโมท TV ได้ตามปกติ"
+  "versionCode": 4,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.4/Flixa1.0.4.apk",
+  "releaseNotes": "1.เพิ่มเว็บ/n2.แก้ไขบั๊กในจุดต่างๆ"
 }
