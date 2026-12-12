@@ -1,7 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.5/Flixa1.0.5.apk",
-  "releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.5\n\n➕ เพิ่มแหล่งข้อมูลเว็บใหม่\n🎯 กรอบโฟกัสชัดเจน ใช้งานรีโมตง่ายขึ้น\n⚡ แก้ไขปุ่มปรับความเร็วให้ทำงานได้สมบูรณ์"
-
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.6/Flixa1.0.6.apk",
+  "releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.6\n\n🛡️ เพิ่มระบบ DNS ส่วนตัว (Cloudflare DoH) ป้องกันการบล็อกเว็บ\n⏭️ เพิ่มระบบเล่นตอนถัดไปอัตโนมัติเมื่อดูจบตอน\n🎯 ปรับปรุงการเลื่อนโฟกัสด้วยรีโมทในหน้าตั้งค่า"
 }
