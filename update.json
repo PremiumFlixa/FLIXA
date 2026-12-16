@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.9/Flixa1.0.9.apk",
-  "releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.9\n\n🎬 ปรับปรุง UI หน้าเล่นวิดีโอ (Player) ใหม่ ให้สวยงาม ใช้งานง่าย และควบคุมได้สะดวกขึ้น\n⚡ แก้ไขปัญหาการโหลดข้อมูลเกินความจำเป็น ช่วยลดอาการค้างและเพิ่มความเสถียรในการเล่นสตรีม"
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.9/Flixa1.0.10.apk",
+  "releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.10\n\n🛠️ แก้ไขปัญหาการดูหนังและซีรีส์จากเว็บ GoSeries4K อัปเดตระบบดึงลิงก์สตรีม\n🛠️ แก้ไขปัญหาการดูหนังและซีรีส์จากเว็บ Flixmono อัปเดตระบบดึงลิงก์สตรีม"
 }
