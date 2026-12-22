@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.10",
-  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.10/Flixa1.0.10.apk",
-  "releaseNotes": "🚀 มีอะไรใหม่ใน v1.0.10\n\n🛠️ แก้ไขปัญหาการดูหนังและซีรีส์จากเว็บ GoSeries4K อัปเดตระบบดึงลิงก์สตรีม\n🛠️ แก้ไขปัญหาการดูหนังและซีรีส์จากเว็บ Flixmono อัปเดตระบบดึงลิงก์สตรีม"
+  "versionCode": 999,
+  "versionName": "ยกเลิกการใช้งาน",
+  "apkUrl": "https://google.com",
+  "releaseNotes": "⚠️ แอปเวอร์ชันนี้ถูกยกเลิกการให้บริการถาวร กรุณาติดต่อผู้ดูแลกลุ่มเพื่อรับลิงก์ดาวน์โหลดแอปใหม่"
 }
