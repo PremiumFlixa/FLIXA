@@ -1,6 +1,7 @@
 {
   "versionCode": 999,
   "versionName": "ยกเลิกการใช้งาน",
+  "forceUpdate": true,
   "apkUrl": "https://google.com",
   "releaseNotes": "⚠️ แอปเวอร์ชันนี้ถูกยกเลิกการให้บริการถาวร กรุณาติดต่อผู้ดูแลกลุ่มเพื่อรับลิงก์ดาวน์โหลดแอปใหม่"
 }
