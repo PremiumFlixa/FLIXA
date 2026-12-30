@@ -1,7 +1,7 @@
 {
-  "versionCode": 999,
-  "versionName": "ยกเลิกการใช้งาน",
-  "forceUpdate": true,
-  "apkUrl": "https://google.com",
-  "releaseNotes": "⚠️ แอปเวอร์ชันนี้ถูกยกเลิกการให้บริการถาวร กรุณาติดต่อผู้ดูแลกลุ่มเพื่อรับลิงก์ดาวน์โหลดแอปใหม่"
+  "versionCode": 11,
+  "versionName": "1.0.11",
+  "apkUrl": "https://github.com/PremiumFlixa/FLIXA/releases/download/v1.0.11/flixa-v1.0.11.apk",
+  "releaseNotes": "- เพิ่มระบบจัดการเพลย์ลิสต์ IPTV\n- ปรับปรุงหน้าจอและประสิทธิภาพการทำงาน",
+  "forceUpdate": true
 }
